@@ -26,4 +26,18 @@ By: G. Hohpe and B. Woolf
 ### Message Configuration Orchestration Components
 * Client Service
 * Server Service
+* Management Console
 
+### Messaging Utilities
+* Dynamic List Manipulator
+* Object Hierarchy Navigator
+* Singleton
+
+### Client-facing Implementations
+* Web UI/Browser
+* Desktop Application
+* Signal-R
+
+### Messaging Oriented Middleware
+* MS Messaging Queue
+* Others... (to follow)
