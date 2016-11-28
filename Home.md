@@ -16,4 +16,9 @@ By: G. Hohpe and B. Woolf
 * Test Message
 * Translator
 
-### 
+### Base Queue Component
+* Message Core
+* Message Receiver
+* Message Sender
+* Queue Gateway
+* Queue Service
