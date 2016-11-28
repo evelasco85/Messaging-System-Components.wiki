@@ -1,2 +1,3 @@
-Utilization and componentization of patterns from "Enterprise Integration Patterns" book by G. Hohpe and B. Woolf
+Samples and Patterns From book: Enterprise Integration Patterns
+By: G. Hohpe and B. Woolf
 
